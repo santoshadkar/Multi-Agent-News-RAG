@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T00:19:56.816554",
+  "generated_at": "2026-12-19T05:59:30.412331",
   "sections": {
     "technology": {
-      "summary": "Today's technology news includes the announcement of Microsoft's third-generation Maia in-house AI chip, which will make the company less reliant on Nvidia's GPUs. Amazon has over 1 million robot workers, which raises questions about the future of human employees. A former Plaud executive has raised $26 million for an AI app that listens to users in the background. TechCrunch Disrupt 2026 will focus on building enduring companies in the AI era.\n\nOther news includes the launch of the Fitbit Edge, a fitness tracker for those who don't want to go totally screenless, and the upcoming Apple \"Welcome Home\" event, which is expected to feature smart home-related announcements. Additionally, a writer shares their experience with learning to use local AI, and an article explores why the LeapPad couldn't survive the iPad.",
+      "summary": "Today's most important technology news includes the announcement of Microsoft's new AI chip, the Maia 300, which will make the company less reliant on Nvidia's GPUs. Amazon has over 1 million robot workers, which raises questions about the future of human employees. TechCrunch Disrupt 2026 will focus on building enduring companies in the AI era. Other news includes the launch of the Fitbit Edge fitness tracker, the use of local AI, and the upcoming Apple \"Welcome Home\" event, where new smart home products are expected to be announced.",
       "citations": [
         {
           "headline": "Microsoft\u2019s new AI chip makes it less reliant on Nvidia\u2019s GPUs",
@@ -14,12 +14,6 @@
           "headline": "Amazon has over 1 million robot workers. What\u2019s next for human employees?",
           "url": "https://arstechnica.com/ai/2026/10/inside-amazons-robotic-arms-race-and-what-it-means-for-the-future-of-human-work/",
           "source": "Ars Technica",
-          "published_at": "2026-10-12"
-        },
-        {
-          "headline": "Former Plaud exec raises $26M for AI app that listens to you in the background",
-          "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
-          "source": "TechCrunch",
           "published_at": "2026-10-12"
         },
         {
@@ -35,27 +29,21 @@
           "published_at": "2026-10-12"
         },
         {
-          "headline": "What to expect from Apple\u2019s \u2018Welcome Home\u2019 event",
-          "url": "https://www.theverge.com/tech/1009317/apple-what-to-expect-welcome-home",
-          "source": "The Verge",
-          "published_at": "2026-10-11"
-        },
-        {
           "headline": "Learning to use local AI is exciting, overwhelming, and frustrating",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
           "source": "The Verge",
           "published_at": "2026-10-11"
         },
         {
-          "headline": "Why the LeapPad couldn&#8217;t survive the iPad",
-          "url": "https://www.theverge.com/podcast/1008578/leapfrog-leappad-technology-version-history",
+          "headline": "What to expect from Apple\u2019s \u2018Welcome Home\u2019 event",
+          "url": "https://www.theverge.com/tech/1009317/apple-what-to-expect-welcome-home",
           "source": "The Verge",
           "published_at": "2026-10-11"
         }
       ]
     },
     "finance": {
-      "summary": "Today's most important finance news includes a landmark ruling by the Supreme Court of India, which has urged a probe into reports of hospitals directing patients to specific pharmacies for their medications, and highlighted troubling markups on cancer drugs. This has led to a steep 5% drop in the BSE Hospitals Index, resulting in notable losses for industry giants like Apollo Hospitals and Fortis Healthcare.\n\nIn other news, the Securities and Exchange Board of India and the Reserve Bank of India have teamed up to make it easier for foreign portfolio investors to enter the market. This initiative was marked by the launch of the India Market Access portal in September 2025.\n\nIndian equity benchmarks have experienced a decline over two sessions due to profit booking and rising oil prices. The Nifty 50 index closed down by 95.75 points, reaching 22,620.45.\n\nA resurgent El Ni\u00f1o pattern risks deepening a selloff in Southeast Asian bonds, threatening to push yields higher just as rising US Treasury rates and oil prices squeeze regional debt.",
+      "summary": "Today's most important finance news includes a landmark ruling by the Supreme Court of India, which highlighted troubling markups on cancer drugs enforced by hospitals, urging a probe into reports of patients being directed to specific pharmacies for their medications. The BSE Hospitals Index faced a steep 5% drop, leading to notable losses for industry giants like Apollo Hospitals and Fortis Healthcare.\n\nIn other news, the Securities and Exchange Board of India has teamed up with the Reserve Bank of India to enhance various regulatory procedures, with a primary focus on making it easier for foreign portfolio investors to enter the market. The launch of the India Market Access portal in September 2025 marked a significant step forward in this initiative.\n\nAdditionally, a resurgent El Ni\u00f1o pattern risks deepening a selloff in Southeast Asian bonds, threatening to push yields higher just as rising US Treasury rates and oil prices squeeze regional debt.",
       "citations": [
         {
           "headline": "Hospital stocks slip after SC query on steep cancer drug markups",
@@ -70,12 +58,6 @@
           "published_at": "2026-10-01"
         },
         {
-          "headline": "Stocks in news: Infosys, HDFC Bank, Jio Financial, IRFC, NCC and Blue Dart",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-infosys-hdfc-bank-jio-financial-irfc-ncc-and-blue-dart/articleshow/134599953.cms",
-          "source": "Economic Times Markets",
-          "published_at": "2026-10-01"
-        },
-        {
           "headline": "El Ni\u00f1o to Compound Drag on Southeast Asian Debt, Analysts Say",
           "url": "https://www.livemint.com/market/el-ni-o-to-compound-drag-on-southeast-asian-debt-analysts-say-11790814348661.html",
           "source": "LiveMint Markets",
@@ -84,7 +66,7 @@
       ]
     },
     "politics": {
-      "summary": "The Delhi High Court has dismissed pleas for an SIT probe into the 2020 riots and 2019 Jamia violence. Meanwhile, the Supreme Court will list a plea to allow peaceful protests at Jantar Mantar, where protesters are demanding the resignation of Chief Election Commissioner Gyanesh Kumar. Congress has claimed that tribal students headed for a Mumbai protest were detained.\n\nIn other news, former US President Donald Trump has cited an Indian election that didn't happen to call the US electoral process 'corrupt'. Jairam Ramesh has attacked the CEC, claiming his ability to execute G2's illegal orders makes him a liability for the country. India's foreign exchange reserves have reportedly declined by USD 18.34 billion in a single week.\n\nBengali actor Koel Mallick has joined the BJP.",
+      "summary": "The Delhi High Court has dismissed pleas for an SIT probe into the 2020 riots and 2019 Jamia violence. The Supreme Court will list a plea to allow peaceful protests at Jantar Mantar, where protesters are demanding the resignation of Chief Election Commissioner Gyanesh Kumar. Congress has condemned the detention of tribal students who were heading to Mumbai to protest.\n\nIn other news, Donald Trump has called the US electoral process \"corrupt\", citing an Indian election that didn't happen. Jairam Ramesh has attacked the CEC, saying his ability to execute illegal orders makes him a liability for the country. India's foreign exchange reserves have dropped by $18.34 billion in a single week.\n\nBengali actor Koel Mallick has joined the BJP.",
       "citations": [
         {
           "headline": "Delhi High Court dismisses pleas for SIT probe into 2020 riots, 2019 Jamia violence",

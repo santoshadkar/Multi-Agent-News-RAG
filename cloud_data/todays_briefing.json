@@ -1,9 +1,15 @@
 {
-  "generated_at": "2026-12-21T12:45:04.692830",
+  "generated_at": "2026-12-21T21:31:56.496842",
   "sections": {
     "technology": {
-      "summary": "Today's technology news is dominated by the announcement of Microsoft's new AI chip, which will make the company less reliant on Nvidia's GPUs. The chip is designed to be the primary AI inference system for Microsoft's products and services, improving cost and efficiency while handling the latest reasoning models and agentic tasks.\n\nIn other news, Amazon has over 1 million robot workers, raising questions about the future of human employees. TechCrunch Disrupt 2026 is focusing on building enduring companies in the AI era, while a former Plaud exec has raised $26 million for an AI app that listens to users in the background.\n\nAdditionally, Fitbit has officially announced the Fitbit Edge, a fitness tracker positioned between the Fitbit Air and Google Pixel Watch 5. Apple's upcoming \"Welcome Home\" event is expected to bring refreshes to Apple TV and HomePod Mini, along with a new smart home hub and the potential debut of the homeOS platform.",
+      "summary": "Today's technology news includes the launch of the Fitbit Edge, a fitness tracker that sits between the Fitbit Air and Google Pixel Watch 5 in the company's wearable lineup. Microsoft has announced its third-generation Maia in-house AI chip, designed to improve the cost and efficiency of running AI workloads in the cloud. Amazon now has over 1 million robot workers, raising questions about the future of human employees. TechCrunch Disrupt 2026 will focus on building enduring companies in the AI era, while a former Plaud exec has raised $26 million for an AI app that listens to users in the background.",
       "citations": [
+        {
+          "headline": "The Fitbit Edge is for folks who don\u2019t want to go totally screenless",
+          "url": "https://www.theverge.com/gadgets/1008410/fitbit-edge-price-battery-specs-fitness-tracker",
+          "source": "The Verge",
+          "published_at": "2026-10-12"
+        },
         {
           "headline": "Microsoft\u2019s new AI chip makes it less reliant on Nvidia\u2019s GPUs",
           "url": "https://www.theverge.com/news/1009465/microsoft-maia-300-chip-improvements-rollout",
@@ -27,27 +33,21 @@
           "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
           "source": "TechCrunch",
           "published_at": "2026-10-12"
-        },
-        {
-          "headline": "The Fitbit Edge is for folks who don\u2019t want to go totally screenless",
-          "url": "https://www.theverge.com/gadgets/1008410/fitbit-edge-price-battery-specs-fitness-tracker",
-          "source": "The Verge",
-          "published_at": "2026-10-12"
-        },
-        {
-          "headline": "What to expect from Apple\u2019s \u2018Welcome Home\u2019 event",
-          "url": "https://www.theverge.com/tech/1009317/apple-what-to-expect-welcome-home",
-          "source": "The Verge",
-          "published_at": "2026-10-11"
         }
       ]
     },
     "finance": {
-      "summary": "Today's most important finance news includes the Securities and Exchange Board of India and the Reserve Bank of India's collaboration to simplify regulatory procedures for foreign portfolio investors. Indian equity benchmarks declined due to profit booking and rising oil prices, impacting the Nifty 50 index. A resurgent El Ni\u00f1o pattern may exacerbate Southeast Asian bond selloffs, while Indian hospital stocks slipped after the Supreme Court of India's ruling on cancer drug markups.",
+      "summary": "Today's most important finance news includes the Securities and Exchange Board of India and the Reserve Bank of India's collaboration to simplify regulatory procedures for foreign portfolio investors, with the launch of the India Market Access portal in September 2025. Benchmark indices declined due to global uncertainty and cautious investor sentiment, with the Nifty index under pressure and foreign portfolio investors recording net sales. Indian equity benchmarks also experienced a decline over two sessions due to profit booking and rising oil prices. Additionally, a resurgent El Ni\u00f1o pattern may deepen a selloff in Southeast Asian bonds, pushing yields higher amidst rising US Treasury rates and oil prices.",
       "citations": [
         {
           "headline": "Sebi, RBI join hands to make onboarding easier for FPIs",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-rbi-join-hands-to-make-onboarding-easier-for-fpis/articleshow/134605575.cms",
+          "source": "Economic Times Markets",
+          "published_at": "2026-10-01"
+        },
+        {
+          "headline": "Pre-market action: Here's the trade setup for today's session",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/pre-market-action-heres-the-trade-setup-for-todays-session/articleshow/134605497.cms",
           "source": "Economic Times Markets",
           "published_at": "2026-10-01"
         },
@@ -62,17 +62,11 @@
           "url": "https://www.livemint.com/market/el-ni-o-to-compound-drag-on-southeast-asian-debt-analysts-say-11790814348661.html",
           "source": "LiveMint Markets",
           "published_at": "2026-10-01"
-        },
-        {
-          "headline": "Hospital stocks slip after SC query on steep cancer drug markups",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/hospital-stocks-slip-after-sc-query-on-steep-cancer-drug-markups/articleshow/134605708.cms",
-          "source": "Economic Times Markets",
-          "published_at": "2026-10-01"
         }
       ]
     },
     "politics": {
-      "summary": "Today's most important politics news includes the Delhi High Court's dismissal of pleas for an SIT probe into the 2020 riots and 2019 Jamia violence. The Supreme Court will list a plea to allow peaceful protests at Jantar Mantar, where protesters are demanding the resignation of Chief Election Commissioner Gyanesh Kumar. Congress has condemned the detention of tribal students headed for a protest in Mumbai, seeking the resignation of the tribal development minister and the department's commissioner. Jairam Ramesh has attacked the CEC, citing his ability to execute illegal orders as a liability for the country. Donald Trump has called the US electoral process 'corrupt', citing a non-existent Indian election. India's $18.3 billion forex reserve shock has attracted attention, and Bengali actor Koel Mallick has joined the BJP.",
+      "summary": "Today's most important politics news includes the Delhi High Court's dismissal of pleas for an SIT probe into the 2020 riots and 2019 Jamia violence. The Supreme Court is set to list a plea to allow peaceful protests at Jantar Mantar, where protesters are demanding the resignation of Chief Election Commissioner Gyanesh Kumar. Jairam Ramesh has attacked the CEC, citing his ability to execute illegal orders as a liability for the country. Congress has condemned the detention of tribal students headed for a protest in Mumbai. Meanwhile, former US President Trump has called the US electoral process 'corrupt', citing a non-existent Indian election. India's foreign exchange reserves have reportedly declined by USD 18.34 billion in a single week, and Bengali actor Koel Mallick has joined the BJP.",
       "citations": [
         {
           "headline": "Delhi High Court dismisses pleas for SIT probe into 2020 riots, 2019 Jamia violence",
@@ -93,14 +87,14 @@
           "published_at": "2026-10-05"
         },
         {
-          "headline": "Congress claims tribal students headed for Mumbai protest detained; condemns action",
-          "url": "https://www.thehindu.com/news/national/maharashtra/congress-claims-tribal-students-headed-for-mumbai-protest-detained-condemns-action/article71545863.ece",
+          "headline": "CEC's ability to 'execute G2's illegal orders' makes him a liability for country: Congress",
+          "url": "https://www.thehindu.com/news/national/cecs-ability-to-execute-g2s-illegal-orders-makes-him-a-liability-for-country-congress/article71545831.ece",
           "source": "The Hindu National",
           "published_at": "2026-10-05"
         },
         {
-          "headline": "CEC's ability to 'execute G2's illegal orders' makes him a liability for country: Congress",
-          "url": "https://www.thehindu.com/news/national/cecs-ability-to-execute-g2s-illegal-orders-makes-him-a-liability-for-country-congress/article71545831.ece",
+          "headline": "Congress claims tribal students headed for Mumbai protest detained; condemns action",
+          "url": "https://www.thehindu.com/news/national/maharashtra/congress-claims-tribal-students-headed-for-mumbai-protest-detained-condemns-action/article71545863.ece",
           "source": "The Hindu National",
           "published_at": "2026-10-05"
         },
